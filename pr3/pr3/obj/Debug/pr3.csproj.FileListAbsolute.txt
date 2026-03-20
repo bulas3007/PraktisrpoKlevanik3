@@ -1,0 +1,7 @@
+D:\236\pr3\pr3\bin\Debug\pr3.exe.config
+D:\236\pr3\pr3\bin\Debug\pr3.exe
+D:\236\pr3\pr3\bin\Debug\pr3.pdb
+D:\236\pr3\pr3\obj\Debug\pr3.csproj.AssemblyReference.cache
+D:\236\pr3\pr3\obj\Debug\pr3.csproj.CoreCompileInputs.cache
+D:\236\pr3\pr3\obj\Debug\pr3.exe
+D:\236\pr3\pr3\obj\Debug\pr3.pdb
